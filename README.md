@@ -4,6 +4,8 @@ Har hafte ek asli problem. Pehle samjho, phir solution banao, phir becho.
 
 Problems Razorpay ke [Fix My Itch](https://razorpay.com/m/fix-my-itch/) list se liye jaate hain — 10,000+ verified problems, har ek ka Itch Score.
 
+**Rule: sirf Itch Score 85+ wali problems.**
+
 ## Format
 
 1. **Problem** — kisko dard hai, paisa/time kahan ruk raha hai
@@ -15,6 +17,6 @@ Problems Razorpay ke [Fix My Itch](https://razorpay.com/m/fix-my-itch/) list se 
 
 | # | Problem | Itch Score | Status |
 |---|---------|-----------|--------|
-| 01 | Micro-SMEs hafte ke 10+ ghante invoice management mein waste karte hain | 67.5 | Solution document ready |
+| 01 | Tenants ko security deposit bina dispute ke wapas kyun nahi milta? | 94.5 | Solution document ready |
 
 Har episode ka solution document uske folder mein hai.
